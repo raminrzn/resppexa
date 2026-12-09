@@ -50,7 +50,7 @@ The **RESP score** (Respiratory ECMO Survival Prediction) for adults receiving E
 | Check | Result |
 |---|---|
 | 1,220 cases computed independently (Python) from Table 3: each band on both sides of its boundary, every diagnosis with all 128 combinations of the binary items, both extremes (−22 and 15), 300 random patients | 1,220 / 1,220 identical score, class and survival |
-| Authors' calculator (respscore.com, archived copy), 3 cases entered by hand | pending |
+| Authors' calculator (respscore.com, Wayback Machine copy of February 2024), 3 cases entered by hand on 9 Dec 2026 and covering all 12 items | 3 / 3 identical score (0, 3 and −15) |
 | Published worked cases | none from the authors. The CRAN `cliot` documentation gives PaCO2 and PIP −2 each (Table 3: −1), so it was not used |
 
 ## Service
